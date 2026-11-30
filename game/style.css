@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10160f;
+  color: #dfe6f2;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #4a7c3a;
+  border-radius: 6px;
+  cursor: crosshair;
+}
+#foot {
+  text-align: center;
+  font-size: 13px;
+  color: #9aa8a0;
+  margin: 10px 0 0;
+}
